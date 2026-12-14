@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Nền tinh vân & ánh sáng chuyển động -->
+    <div class="cosmic-bg"></div>
+
+    <!-- Canvas chính: nền sao, sóng ánh sáng, trái tim hạt khổng lồ -> ghép thành chữ Happy Birthday & pháo hoa -->
+    <canvas id="mainCanvas"></canvas>
+
+    <!-- Khu vực phong thư to màu trắng xuất hiện sau chữ Happy Birthday -->
+    <main class="envelope-stage" id="envelopeStage">
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="envelope-glow"></div>
+            <div class="envelope">
+                <div class="envelope-back"></div>
+
+                <!-- Lá thư trượt từ trong phong thư lên: Tự do chỉnh sửa lời chúc không giới hạn chữ -->
+                <div class="letter" id="letter">
+                    <div class="letter-header">
+                        <h2>Gửi người đặc biệt của em</h2>
+                        <button class="close-btn" id="closeBtn" title="Thu thư lại">×</button>
+                    </div>
+                    <div class="letter-body">
+                        <p>Chúc mừng sinh nhật chị!</p>
+                        <p>
+                            Chúc chị có một ngày sinh nhật thật nhiều niềm vui và thật hạnh phúc nhá.
+                        </p>
+                        <p>
+                            Chúc chị bước sang tuổi mới thật rực rỡ như những chùm pháo hoa này — luôn mạnh khỏe, bình an, gặp thật nhiều may mắn và chạm tới mọi điều mà chị luôn mong ước.
+                        </p>
+                        <p>
+                            Mong rằng những ngày phía trước sẽ nhẹ nhàng với chị một chút. Mong cho nắng ghé vừa đủ ấm, mưa rơi vừa đủ dịu, những điều chị chờ sẽ đến với chị thật đúng lúc.
+                        </p>
+                        <p>
+                            Mong rằng mỗi ngày mới đến với chị đều tràn ngập tiếng cười, tràn ngập niềm vui và cùng với những khoảnh khắc thật đáng nhớ bên những người mà chị thương yêu.
+                        </p>
+                        <p>
+                            Em vẫn ở đây, bên cạnh chị.
+                        </p>
+                        <p class="signature">Em thương chị<br>MuZann đâyyy</p>
+                    </div>
+                </div>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="wax-seal">❤</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
